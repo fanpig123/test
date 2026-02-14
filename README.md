@@ -17,7 +17,7 @@ python3 reimburse_organizer.py [扫描目录] --output [输出目录]
 
 ## 识别逻辑
 
-1. **仅处理图片/PDF**：`.pdf/.png/.jpg/.jpeg/.bmp/.tif/.tiff/.webp`
+1. **仅处理图片/PDF**：`.pdf/.png/.jpg/.jpeg/.jfif/.bmp/.gif/.webp/.tif/.tiff/.heic/.heif/.heix`
 2. **文本提取**：
    - PDF 优先尝试 `pypdf`，其次 `pdfplumber`
    - 图片尝试 `Pillow + pytesseract`
@@ -29,3 +29,6 @@ python3 reimburse_organizer.py [扫描目录] --output [输出目录]
    - 就诊人：优先匹配 `姓名: 张三 / 患者: 张三 / 就诊人: 张三`，否则回退到疑似姓名片段
 
 > 如果 OCR 依赖未安装，或者文件是纯扫描件但无法识别，文件会进入 `待人工确认`。
+
+
+> 说明：iPhone 常见是 HEIC/HEIF（你提到的 heix 也已兼容）。若系统缺少 HEIC 解码支持，文件会进入 `待人工确认`。

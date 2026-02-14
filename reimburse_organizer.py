@@ -23,7 +23,12 @@ DATE_PATTERNS = [
     re.compile(r"(20\d{2})[-_.年/](\d{1,2})[-_.月/](\d{1,2})"),
     re.compile(r"(20\d{2})(\d{2})(\d{2})"),
 ]
-CONTENT_EXTENSIONS = {".pdf", ".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff", ".webp"}
+CONTENT_EXTENSIONS = {
+    ".pdf",
+    ".png", ".jpg", ".jpeg", ".jfif", ".bmp", ".gif", ".webp",
+    ".tif", ".tiff",
+    ".heic", ".heif", ".heix",
+}
 
 
 @dataclass
